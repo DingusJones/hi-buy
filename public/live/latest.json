@@ -6,7 +6,7 @@
       "url": "https://finance.yahoo.com/quote/AAPL/",
       "unit": "USD",
       "delay": "Unofficial / potentially delayed; rights-unverified; not a licensed consolidated feed",
-      "retrievedAt": "2026-12-24T01:50:55.649Z",
+      "retrievedAt": "2026-12-24T07:57:02.074Z",
       "observedAt": "2026-12-23T21:00:01.000Z",
       "status": "available",
       "error": null,
@@ -1030,6 +1030,14 @@
           "low": 340.7200012207031,
           "close": 341.5400085449219,
           "volume": 32541400
+        },
+        {
+          "date": "2026-12-23",
+          "open": 342.4700012207031,
+          "high": 343.1099853515625,
+          "low": 340.3800048828125,
+          "close": 342.42999267578125,
+          "volume": 24380300
         }
       ]
     },
@@ -1038,7 +1046,7 @@
       "url": "https://finance.yahoo.com/quote/SPY/",
       "unit": "USD",
       "delay": "Unofficial / potentially delayed; rights-unverified; not a licensed consolidated feed",
-      "retrievedAt": "2026-12-24T01:50:55.649Z",
+      "retrievedAt": "2026-12-24T07:57:02.074Z",
       "observedAt": "2026-12-23T21:00:00.000Z",
       "status": "available",
       "error": null,
@@ -2062,6 +2070,14 @@
           "low": 724.5499877929688,
           "close": 728.7000122070312,
           "volume": 42676600
+        },
+        {
+          "date": "2026-12-23",
+          "open": 728.510009765625,
+          "high": 734.8200073242188,
+          "low": 726.9400024414062,
+          "close": 734.4400024414062,
+          "volume": 34046700
         }
       ]
     },
@@ -2070,14 +2086,14 @@
       "url": "https://www.coingecko.com/en/api",
       "unit": "USD",
       "delay": "Aggregate / cached; delay unknown",
-      "retrievedAt": "2026-12-24T01:50:55.649Z",
-      "observedAt": "2026-12-24T01:50:25.000Z",
+      "retrievedAt": "2026-12-24T07:57:02.074Z",
+      "observedAt": "2026-12-24T07:56:22.000Z",
       "status": "available",
       "error": null,
-      "price": 47085,
-      "change": 0.049203079818952215,
-      "volume": 23399626302.567516,
-      "marketCap": 947555829588.7784,
+      "price": 47782,
+      "change": 0.9210906882089557,
+      "volume": 23138368010.326126,
+      "marketCap": 961504328269.7456,
       "bars": []
     },
     "ethereum": {
@@ -2085,14 +2101,14 @@
       "url": "https://www.coingecko.com/en/api",
       "unit": "USD",
       "delay": "Aggregate / cached; delay unknown",
-      "retrievedAt": "2026-12-24T01:50:55.649Z",
-      "observedAt": "2026-12-24T01:50:39.000Z",
+      "retrievedAt": "2026-12-24T07:57:02.074Z",
+      "observedAt": "2026-12-24T07:56:22.000Z",
       "status": "available",
       "error": null,
-      "price": 1528.25,
-      "change": 0.7635906981538596,
-      "volume": 8559604608.27632,
-      "marketCap": 186936371470.9656,
+      "price": 1550.36,
+      "change": 1.6110425925025145,
+      "volume": 8137590644.859494,
+      "marketCap": 189534127308.67514,
       "bars": []
     },
     "solana": {
@@ -2100,14 +2116,14 @@
       "url": "https://www.coingecko.com/en/api",
       "unit": "USD",
       "delay": "Aggregate / cached; delay unknown",
-      "retrievedAt": "2026-12-24T01:50:55.649Z",
-      "observedAt": "2026-12-24T01:50:25.000Z",
+      "retrievedAt": "2026-12-24T07:57:02.074Z",
+      "observedAt": "2026-12-24T07:56:22.000Z",
       "status": "available",
       "error": null,
-      "price": 59.04,
-      "change": 0.5543695446312913,
-      "volume": 2939748695.247845,
-      "marketCap": 35217176140.80768,
+      "price": 59.65,
+      "change": 0.9604478744874143,
+      "volume": 2645531205.4728627,
+      "marketCap": 35589925637.67906,
       "bars": []
     },
     "wti": {
